@@ -63,7 +63,7 @@ To handle real-time timestamps across different server/client timezones, compone
 
 ##  Acknowledgments
 
-Project concept inspired by **JavaScript Mastery**[JavaScript Mastery](https://www.youtube.com/@javascriptmastery). Re-designed and re-implemented as a modern Next.js 16 application with custom real-time hooks and a unique visual identity.
+Project concept inspired by [JavaScript Mastery](https://www.youtube.com/@javascriptmastery). Re-designed and re-implemented as a modern Next.js 16 application with custom real-time hooks and a unique visual identity.
 
 ---
 
